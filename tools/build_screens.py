@@ -1,4 +1,4 @@
-"""Convert the canvas screens (src/*.html) into standalone prototype pages (public/screens/*.html)."""
+"""Convert the canvas screens (src/*.html) into standalone prototype pages (docs/screens/*.html)."""
 import re, pathlib, json
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
