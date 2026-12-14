@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group purchase for Tedooo · Product design case study</title>
+<meta name="description" content="Designing a group purchase flow for Tedooo, a social marketplace for crafters: $15 alone or $10 each when 4 people buy together in 48 hours.">
+<meta property="og:title" content="Group purchase for Tedooo · Product design case study">
+<meta property="og:description" content="$15 alone, $10 each in a group of 4. A clickable case study: problem, research, solution, expected impact.">
+<meta property="og:image" content="/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230BB5B0'/%3E%3Cpath d='M9 22c0-3 2.5-5 7-5s7 2 7 5' stroke='%23191E1C' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='11' r='3.5' fill='%23191E1C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Tedooo · Group purchase</a>
+    <nav aria-label="Sections">
+      <a href="#problem">Problem</a>
+      <a href="#research">Research</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#solution">Solution</a>
+      <a href="#impact">Impact</a>
+      <a href="#learnings">Learnings</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Product design case study</span>
+    <h1>Buy together, pay less: group purchase for Tedooo</h1>
+    <p class="lead">Tedooo is a social marketplace for crafters. I designed how a buyer starts a group, brings friends from outside the app, and unlocks a lower price together, from the first glance at the catalog to “group complete”.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product designer: flows, UI, prototype</dd></div>
+      <div><dt>Brief</dt><dd>$15 alone or $10 each when 4 people buy within 48 hours</dd></div>
+      <div><dt>Platform</dt><dd>iOS app, plus a mobile web page for invited friends</dd></div>
+      <div><dt>Context</dt><dd>Home assignment, 2026. Not a shipped product</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!--CASE-START-->
+<section class="block" id="problem">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">01 · Problem</span>
+      <div>
+        <h2>A cheaper price is easy. Bringing new people is the hard part.</h2>
+      </div>
+    </div>
+    <div class="body">
+      <p>Tedooo wanted a group deal: an item costs <strong>$15 alone</strong>, or <strong>$10 each</strong> if the buyer and 3 friends buy it within <strong>48 hours</strong>. The business goal behind it was clear: more purchases, and, above all, <strong>new users who come from outside Tedooo</strong>.</p>
+      <p>That last part is what makes it different from Pinduoduo, the Chinese app that made group buying famous. There, strangers who already use the app fill each other’s groups. Here, the buyer has to bring friends in herself. So the design has to work for two people at once: the buyer who asks, and the friend who gets a link and has never heard of Tedooo.</p>
+    </div>
+    <div class="body" style="margin-top:32px">
+      <div class="cards">
+        <div class="card"><h3>The buyer worries</h3><p>“Will I be charged if my friends don’t join? Will I look like I’m spamming them for a discount?”</p></div>
+        <div class="card"><h3>The friend worries</h3><p>“Who is this app? Do I have to install it? What am I paying for, and when?”</p></div>
+        <div class="card"><h3>The business needs</h3><p>Groups that actually fill, new sign-ups from outside, and no damage to trust from fake urgency.</p></div>
+      </div>
+    </div>
+    <div class="body" style="margin-top:32px">
+      <div class="card hmw"><span class="eyebrow">Design question</span><p>How might we let a buyer turn a $15 item into a $10 one by bringing friends, so that it brings new people into Tedooo and never feels like spam or a trap?</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">02 · Research &amp; insights</span>
+      <div>
+        <h2>What group buying gets right, and what it gets wrong</h2>
+        <p class="intro" style="margin-top:10px">I looked at Pinduoduo and Temu, research on goals and referrals, and studies of dark patterns in e-commerce. Each insight became a rule for the design.</p>
+      </div>
+    </div>
+    <div class="body insights">
+      <div class="insight">
+        <h3>Show both prices, all the time</h3>
+        <p>Pinduoduo shows the solo and the group price side by side on every product and keeps a sticky “Start a group” bar. People decide faster when they see the saving before they open an item.</p>
+        <p class="so"><strong>So:</strong> both prices on the catalog card and the product page, the group price larger and always labelled “with group”.</p>
+      </div>
+      <div class="insight">
+        <h3>Invite first, not open groups</h3>
+        <p>Pinduoduo fills groups with strangers who already use the app. That helps sales, but brings no new users, which is Tedooo’s main goal.</p>
+        <p class="so"><strong>So:</strong> the invite screen puts WhatsApp, Messenger and Instagram first and Tedooo friends second. Invited friends can join on the web, without installing the app.</p>
+      </div>
+      <div class="insight">
+        <h3>People speed up near the finish</h3>
+        <p>The closer people get to a goal, the harder they push (goal-gradient effect), and progress that has already started feels closer to done (endowed progress).</p>
+        <p class="so"><strong>So:</strong> the buyer counts as 1 of 4 from the first second, and the group screen leads with “Just 1 more to unlock $10”.</p>
+        <p class="src">Kivetz, Urminsky &amp; Zheng 2006 · Nunes &amp; Drèze 2006</p>
+      </div>
+      <div class="insight">
+        <h3>Sharing works when the friend wins too</h3>
+        <p>Referral rewards that benefit the friend feel generous; rewards only for the sender feel self-interested. Referred customers also stay longer and are worth more.</p>
+        <p class="so"><strong>So:</strong> the invite message says “we all pay $10”, and the friend’s page starts with who invited them, not with the brand.</p>
+        <p class="src">Gershon, Cryder &amp; John 2020 · Schmitt, Skiera &amp; Van den Bulte 2011</p>
+      </div>
+      <div class="insight warn">
+        <h3>Avoid the dark side of group buying</h3>
+        <p>A study of 11,000 shopping sites found fake discounts, fake countdowns and guilt-tripping buttons on many of them. They lift short-term clicks and erode trust.</p>
+        <p class="so"><strong>So:</strong> $15 is never struck through, the timer is small and only turns red in the last 2 hours, nobody pays until the group is full, and saying “Not now” to an invite is silent.</p>
+        <p class="src">Mathur et al. 2019, “Dark Patterns at Scale”</p>
+      </div>
+      <div class="insight">
+        <h3>Brand teal can’t carry small text</h3>
+        <p>Tedooo’s mint teal on white is 2.55:1, below the 4.5:1 that WCAG requires for small text.</p>
+        <p class="so"><strong>So:</strong> teal is used for fills, icons and the social “Start a group” button with dark text; all small text is dark gray or indigo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!--CASE-END-->
+
+<section class="proto-sec" id="prototype">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Prototype</span>
+      <div>
+        <h2>Click through it</h2>
+        <p class="intro" style="margin-top:10px">Four people, four paths. Pick a scenario on the left, then tap the screen like a phone. Long screens scroll inside the phone.</p>
+      </div>
+    </div>
+    <div class="proto" data-proto>
+      <aside class="proto-nav">
+        <div data-proto-nav></div>
+        <div class="proto-tools">
+          <button class="btn" data-back disabled>← Back</button>
+          <button class="btn" data-restart>↺ Restart</button>
+        </div>
+      </aside>
+      <div class="stage">
+        <div class="phone" data-phone>
+          <div class="phone-body">
+            <div class="screen">
+              <div class="island" aria-hidden="true"></div>
+              <iframe title="Tedooo group purchase prototype" loading="eager"></iframe>
+              <div class="home-ind" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="caption" aria-live="polite">
+          <div class="row"><span class="num" data-cap-num>01</span><h3 data-cap-title>Grid</h3></div>
+          <p data-cap-text></p>
+          <p class="tip" data-cap-tip></p>
+        </div>
+      </div>
+      <div class="mobile-cta">
+        <img src="og-phone.png" alt="Preview of the product grid screen">
+        <h3>Open the prototype</h3>
+        <p>It opens full screen, so it feels like the real app.</p>
+        <a class="btn primary" href="prototype.html">Open prototype →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--CASE2-START-->
+<section class="block" id="solution">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">03 · Solution</span>
+      <div>
+        <h2>Six decisions that shape the flow</h2>
+        <p class="intro" style="margin-top:10px">15 screens across 4 people: Anna starts the group, Kate is new to Tedooo, Mia already uses it, and the paths for when things don’t go to plan.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/Main.jpg" alt="Catalog grid with a group deal card" loading="lazy"><img src="shots/Product.jpg" alt="Product page with the group deal block" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">1</span>
+        <h3>Two honest prices</h3>
+        <p>The group price is the biggest number, but it always says “each, in a group of 4”, and “$15 alone” stays visible. No strike-through: both prices are real choices, not a fake discount.</p>
+        <p>The terms sit right under the price: no payment now, 48 hours, nobody is charged if the group doesn’t fill. Money risk is the first fear, so it’s answered first.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/Invite.jpg" alt="Invite friends screen with WhatsApp, Messenger and Instagram" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">2</span>
+        <h3>Invite first, outside channels first</h3>
+        <p>Tapping “Start a group” creates the group right away: Anna is already 1 of 4. There is no extra confirmation step.</p>
+        <p>WhatsApp, Messenger and Instagram come before Tedooo friends, because the goal is new users. The message is editable and shows a preview, so Anna sees exactly what her friend will get.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/Forming.jpg" alt="Group forming screen, 3 of 4 joined" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">3</span>
+        <h3>Progress, not pressure</h3>
+        <p>“Just 1 more to unlock $10” and a progress bar carry the screen. The timer is a small pill; it turns red only in the last 2 hours.</p>
+        <p>“Remind” works only for friends on Tedooo and only once a day, so the feature can’t become a spam tool. Rare and destructive actions, like leaving, live under ⋯.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/InviteeLanding.jpg" alt="Web landing for an invited friend" loading="lazy"><img src="shots/YoureIn.jpg" alt="You're in confirmation" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">4</span>
+        <h3>A new friend joins without the app</h3>
+        <p>The WhatsApp link opens a web page, not an app-store detour, where most new users drop off. It starts with “Anna invited you”, because trust comes from the friend.</p>
+        <p>Sign-up is one tap with Apple or Google, in a sheet over the group, so the reason to sign up stays visible. Then everyone sees the same progress card, and a soft ask to fill the last spot keeps the loop going.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/LeftGroup.jpg" alt="Product page with Undo snackbar after leaving" loading="lazy"><img src="shots/Expired.jpg" alt="Time ran out screen" loading="lazy"><img src="shots/GroupFull.jpg" alt="Group is full screen" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">5</span>
+        <h3>No dead ends</h3>
+        <p>Leaving shows a 5-second Undo; friends are told only after it closes. When time runs out, the screen leads with “No one was charged” and offers a restart with the same friends. A friend who arrives late isn’t turned away: they can start their own group.</p>
+        <p>Every “failure” keeps the people who already said yes, and the sale.</p>
+      </div>
+    </div>
+
+    <div class="decision">
+      <div class="shots"><img src="shots/Complete.jpg" alt="Group complete with the Squad Starter badge" loading="lazy"></div>
+      <div class="txt">
+        <span class="dn">6</span>
+        <h3>Bonus: a badge for bringing people in</h3>
+        <p>The brief asked for a gamification badge that moves a metric. “Squad Starter” is tied to the metric that matters most here: completed groups that bring in new users.</p>
+        <p>The medal has a 4-segment ring that fills as friends join, so the badge and the group progress are one thing. On “Group complete” it unlocks and can be shared.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="impact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">04 · Impact</span>
+      <div>
+        <h2>Expected impact and how to measure it</h2>
+        <p class="intro" style="margin-top:10px">This is a concept, so there is no real data yet. Below are the hypotheses I would test and the metrics that would prove or disprove them.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="card econ">
+        <span class="eyebrow">Why it can pay off</span>
+        <p>A full group sells <strong>4 items instead of 1</strong>. The $5 discount per person, $20 per group, buys up to <strong>3 new accounts</strong> that arrive through a friend, the kind of customer that tends to stay longer. In effect the discount is the acquisition cost.</p>
+      </div>
+      <table class="metrics">
+        <thead><tr><th>Hypothesis</th><th>Metric</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tag">North star</span> Group deals bring new people into Tedooo</td><td>New sign-ups from group invites, per week</td></tr>
+          <tr><td>Showing both prices up front makes people start groups</td><td>Groups started ÷ views of group-deal items</td></tr>
+          <tr><td>Clear terms and progress make groups fill</td><td>Groups completed within 48 h ÷ groups started</td></tr>
+          <tr><td>A web landing beats “install the app first”</td><td>Invite link opens → sign-ups</td></tr>
+          <tr><td>Restart and “start your own group” save failed groups</td><td>Purchases after “Time ran out” and “Group full”</td></tr>
+          <tr><td>The badge pushes people to finish the last invite</td><td>Completion rate at 3 of 4, with and without the badge</td></tr>
+        </tbody>
+      </table>
+      <div class="card guard">
+        <h3>Guardrails</h3>
+        <p>Things that must not get worse: full-price purchases on the same items, complaints about unexpected charges, and push opt-outs after invites. If they move, the feature is creating pressure instead of value.</p>
+      </div>
+      <p class="muted">Launch plan: an A/B test on a share of group-deal items, with the metrics above split by new vs existing users.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="learnings">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">05 · Learnings &amp; next steps</span>
+      <div><h2>What I’d take forward</h2></div>
+    </div>
+    <div class="body">
+      <div class="cards">
+        <div class="card"><h3>Copying the pattern isn’t copying the goal</h3><p>Pinduoduo’s mechanics are great for sales between existing users. Tedooo’s goal, new users, changed the core of the flow: invites first, web landing, friend-to-friend trust.</p></div>
+        <div class="card"><h3>Honesty is a design material</h3><p>Every pressure tactic I rejected (strike-through, big red timer, guilt buttons) was replaced by a clear answer to a real fear: when do I pay, what if it fails, who sees my “no”.</p></div>
+        <div class="card"><h3>The edge cases are the product</h3><p>Leaving, timing out and arriving late happen to most groups. Designing them early kept the people and the sale in every branch.</p></div>
+      </div>
+      <h3 style="margin-top:36px">Next steps</h3>
+      <ul class="next">
+        <li>Usability test the invite and web landing with people who have never used Tedooo.</li>
+        <li>Validate the payment model with the team: pay on join vs pay when full, and who funds the $5.</li>
+        <li>Explore open groups for existing users as a second phase, once the invite loop works.</li>
+        <li>Design the checkout and the seller side: stock held for groups, notifications, payouts.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!--CASE2-END-->
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Case study for a Tedooo home assignment. Tedooo’s brand, catalog and product photos belong to Tedooo and are used as placeholders. Metrics on this page are hypotheses, not results.</p>
+  </div>
+</footer>
+
+<script src="assets/proto.js"></script>
+<script>
+  var topbar = document.querySelector('.top');
+  addEventListener('scroll', function () { topbar.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+</script>
+</body>
+</html>

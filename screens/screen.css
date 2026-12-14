@@ -1,0 +1,9 @@
+html{scrollbar-width:none;-webkit-text-size-adjust:100%}
+html::-webkit-scrollbar{display:none}
+body{margin:0;background:#fff;overscroll-behavior:none}
+a{-webkit-tap-highlight-color:transparent}
+.scroll-state{opacity:0;pointer-events:none;transition:opacity .2s ease}
+.scroll-state.on{opacity:1;pointer-events:auto}
+.scroll-state > div{z-index:20}
+body.hotspots a[href]:not([href="#"]){outline:2px solid rgba(10,102,194,.55);outline-offset:1px;background-color:rgba(10,102,194,.10);border-radius:6px;transition:none}
+a[href]{transition:outline-color .4s, background-color .4s}
