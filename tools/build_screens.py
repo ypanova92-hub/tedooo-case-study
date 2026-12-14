@@ -2,7 +2,7 @@
 import re, pathlib, json
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC, OUT = ROOT / "src", ROOT / "public" / "screens"
+SRC, OUT = ROOT / "src", ROOT / "docs" / "screens"
 OUT.mkdir(parents=True, exist_ok=True)
 
 BLOBS = {
