@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group purchase for Tedooo · Product design case study</title>
+<meta name="description" content="Designing a group purchase flow for Tedooo, a social marketplace for crafters: $15 alone or $10 each when 4 people buy together in 48 hours.">
+<meta property="og:title" content="Group purchase for Tedooo · Product design case study">
+<meta property="og:description" content="$15 alone, $10 each in a group of 4. A clickable case study: problem, research, solution, expected impact.">
+<meta property="og:image" content="/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230BB5B0'/%3E%3Cpath d='M9 22c0-3 2.5-5 7-5s7 2 7 5' stroke='%23191E1C' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='11' r='3.5' fill='%23191E1C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Tedooo · Group purchase</a>
+    <nav aria-label="Sections">
+      <a href="#problem">Problem</a>
+      <a href="#research">Research</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#solution">Solution</a>
+      <a href="#impact">Impact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Product design case study</span>
+    <h1>Buy together, pay less: group purchase for Tedooo</h1>
+    <p class="lead">Tedooo is a social marketplace for crafters. I designed how a buyer starts a group, brings friends from outside the app, and unlocks a lower price together, from the first glance at the catalog to “group complete”.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product designer: flows, UI, prototype</dd></div>
+      <div><dt>Brief</dt><dd>$15 alone or $10 each when 4 people buy within 48 hours</dd></div>
+      <div><dt>Platform</dt><dd>iOS app, plus a mobile web page for invited friends</dd></div>
+      <div><dt>Context</dt><dd>Home assignment, 2026. Not a shipped product</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!--CASE-START-->
+<!--CASE-END-->
+
+<section class="proto-sec" id="prototype">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Prototype</span>
+      <div>
+        <h2>Click through it</h2>
+        <p class="intro" style="margin-top:10px">Four people, four paths. Pick a scenario on the left, then tap the screen like a phone. Long screens scroll inside the phone.</p>
+      </div>
+    </div>
+    <div class="proto" data-proto>
+      <aside class="proto-nav">
+        <div data-proto-nav></div>
+        <div class="proto-tools">
+          <button class="btn" data-back disabled>← Back</button>
+          <button class="btn" data-restart>↺ Restart</button>
+        </div>
+      </aside>
+      <div class="stage">
+        <div class="phone" data-phone>
+          <div class="phone-body">
+            <div class="screen">
+              <div class="island" aria-hidden="true"></div>
+              <iframe title="Tedooo group purchase prototype" loading="eager"></iframe>
+              <div class="home-ind" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="caption" aria-live="polite">
+          <div class="row"><span class="num" data-cap-num>01</span><h3 data-cap-title>Grid</h3></div>
+          <p data-cap-text></p>
+          <p class="tip" data-cap-tip></p>
+        </div>
+      </div>
+      <div class="mobile-cta">
+        <img src="og-phone.png" alt="Preview of the product grid screen">
+        <h3>Open the prototype</h3>
+        <p>It opens full screen, so it feels like the real app.</p>
+        <a class="btn primary" href="prototype.html">Open prototype →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--CASE2-START-->
+<!--CASE2-END-->
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Case study for a Tedooo home assignment. Tedooo’s brand, catalog and product photos belong to Tedooo and are used as placeholders. Metrics on this page are hypotheses, not results.</p>
+  </div>
+</footer>
+
+<script src="assets/proto.js"></script>
+<script>
+  var topbar = document.querySelector('.top');
+  addEventListener('scroll', function () { topbar.classList.toggle('scrolled', scrollY > 8); }, { passive: true });
+</script>
+</body>
+</html>

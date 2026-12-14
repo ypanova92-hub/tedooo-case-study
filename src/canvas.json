@@ -1,0 +1,360 @@
+{
+"v": 3,
+"attachments": {},
+"boards": {
+"Complete.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "05 Group complete",
+"w": 390,
+"x": 2820,
+"y": 0
+},
+"Expired.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "09 Time ran out",
+"w": 390,
+"x": 2820,
+"y": 2300
+},
+"Forming.dc.html": {
+"h": 1064,
+"is_interactive": true,
+"title": "04 Group forming · 3 of 4",
+"w": 390,
+"x": 2350,
+"y": 0
+},
+"HowItWorks.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "02b How it works",
+"w": 390,
+"x": 1410,
+"y": 0
+},
+"InAppInvite.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "15 Invite in app",
+"w": 390,
+"x": 1880,
+"y": 5900
+},
+"Invite.dc.html": {
+"h": 1040,
+"is_interactive": true,
+"title": "03 Invite friends · 1 of 4",
+"w": 390,
+"x": 1880,
+"y": 0
+},
+"InviteeLanding.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "10 New friend · web landing",
+"w": 390,
+"x": 1410,
+"y": 4100
+},
+"Main.dc.html": {
+"h": 1370,
+"is_interactive": true,
+"title": "01 Grid",
+"w": 390,
+"x": 0,
+"y": 0
+},
+"Product.dc.html": {
+"h": 2264,
+"is_interactive": true,
+"title": "02 Product page",
+"w": 390,
+"x": 470,
+"y": 0
+},
+"ProductSticky.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "02a Product · scrolled",
+"w": 390,
+"x": 940,
+"y": 0
+},
+"Push.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "14 Existing friend · push",
+"w": 390,
+"x": 1410,
+"y": 5900
+},
+"SignUp.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "11 Sign up",
+"w": 390,
+"x": 1880,
+"y": 4100
+},
+"YoureIn.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "12 Friend · you’re in",
+"w": 390,
+"x": 2350,
+"y": 4100
+},
+"LeaveGroup.dc.html": {
+"x": 1880,
+"y": 2300,
+"w": 390,
+"h": 844,
+"title": "07 Leave group · confirm",
+"is_interactive": true
+},
+"GroupFull.dc.html": {
+"x": 2820,
+"y": 4100,
+"w": 390,
+"h": 844,
+"title": "13 Late friend · group full",
+"is_interactive": true
+},
+"MoreMenu.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "06 Group options (⋯)",
+"w": 390,
+"x": 1410,
+"y": 2300
+},
+"LeftGroup.dc.html": {
+"h": 844,
+"is_interactive": true,
+"title": "08 After leaving · Undo",
+"w": 390,
+"x": 2350,
+"y": 2300
+}
+},
+"createdOnFiles": {
+"at": "2026-12-11T14:50:00Z",
+"v": 1
+},
+"designSystems": [],
+"launch": {
+"view": "canvas"
+},
+"noteOrder": [
+"title",
+"howto",
+"lane1",
+"lane2",
+"lane3",
+"lane4",
+"n_Main",
+"n_Product",
+"n_ProductSticky",
+"n_HowItWorks",
+"n_Invite",
+"n_Forming",
+"n_Complete",
+"n_MoreMenu",
+"n_LeaveGroup",
+"n_LeftGroup",
+"n_Expired",
+"n_InviteeLanding",
+"n_SignUp",
+"n_YoureIn",
+"n_GroupFull",
+"n_Push",
+"n_InAppInvite"
+],
+"notes": {
+"title": {
+"x": 0,
+"y": -300,
+"text": "Tedooo · Group purchase: customer flow and prototype (v2)",
+"kind": "title1",
+"maxW": 4150,
+"w": 240
+},
+"howto": {
+"x": 0,
+"y": 2300,
+"w": 390,
+"fill": "orange",
+"text": "How to read\nOpen 01 in prototype mode and click through. The number is the screen order; “Next” in each note says where a tap leads.\nPersonas: Anna is the initiator; Mia is already on Tedooo; Kate and Leo are new.\nAssumptions: A1 no payment until the group is full · A2 each person pays their own $10 · A3 the price is held for 24h after the group fills."
+},
+"lane1": {
+"x": 0,
+"y": -140,
+"w": 1300,
+"fill": "gray",
+"text": "LANE 1 · Initiator (Anna), happy flow: grid → product → start a group → invite → group forming → group complete."
+},
+"lane2": {
+"x": 1410,
+"y": 2160,
+"w": 1300,
+"fill": "gray",
+"text": "LANE 2 · Initiator, other paths: group options, leaving the group, time ran out."
+},
+"lane3": {
+"x": 1410,
+"y": 3960,
+"w": 1300,
+"fill": "gray",
+"text": "LANE 3 · Friend NEW to Tedooo (Kate): WhatsApp link → web landing → sign up → you’re in. 13 is the case when the group is already full."
+},
+"lane4": {
+"x": 1410,
+"y": 5760,
+"w": 1300,
+"fill": "gray",
+"text": "LANE 4 · Friend ALREADY on Tedooo (Mia): push → invite in the app → you’re in (12)."
+},
+"n_Main": {
+"x": 0,
+"y": 1410,
+"w": 390,
+"fill": "teal",
+"text": "01 · Grid\nWhat: the client’s catalog with group-deal items mixed in.\nKey decisions:\n• Two prices on the card: “$10 with group” bigger, “$15 alone” below. Users should see the saving before opening the item (Baymard Institute, an independent e-commerce UX research firm: show the reference price next to the deal, https://baymard.com/blog/product-page-price-discounts).\n• $15 is not struck through. Both prices are real choices; a strike-through would suggest a fake discount (Mathur et al. 2019, “Dark Patterns at Scale”, Princeton study of 11K shopping sites, https://arxiv.org/abs/1907.07032).\n• “with group” is dark gray (#484E4C), not mint. Mint text on white is 2.55:1 and fails WCAG AA (Web Content Accessibility Guidelines, the global accessibility standard; small text needs 4.5:1, https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) at 12px. A small mint group icon keeps the brand cue and links the price to the tag.\n• One tag style (Label Small, sentence case, no “!”), max 3 in a fixed order: Group deal → Only N left → New. Mixed styles and case looked inconsistent.\n• No separate “Group deals” filter chip. Group deals live in the normal grid, so they don’t become a hidden niche.\nNext: tap the candles → 02."
+},
+"n_Product": {
+"x": 470,
+"y": 2304,
+"w": 390,
+"fill": "teal",
+"text": "02 · Product page (full length)\nWhat: the client’s product page with a Group deal block added.\nKey decisions:\n• $10 is the biggest number but always labelled “each, in a group of 4”, so the big price never misleads. $15 “buy alone” stays visible above.\n• Terms right under the price: no payment now, 48 hours, nobody charged if it doesn’t fill. Money risk is the #1 fear in group buying.\n• “Start a group” is a Main mint button with ink text (6.6:1). Mint separates the social action from Indigo shopping buttons; white text on mint would fail contrast.\n• Add to Basket (filled) and Buy Now (outline) side by side: one clear primary per row. PayPal moved to the payment step, as three stacked CTAs overloaded the decision (Hick’s law: more options = slower decisions, https://lawsofux.com/hicks-law/).\n• Popular row is a small tag plus “14 people viewing now · in 32 baskets”: real numbers instead of a big banner.\n• Photo counter “1 / 8” sits on a light pill and the status bar on a soft dark gradient: readable on any photo.\n• Reviews are a carousel with “See all 9 reviews”, so there is a clear way to see them all.\n• Color picker removed: the set is described as pastel, an extra choice added nothing.\nNext: Start a group → 03 · How it works → 02b · scroll → 02a."
+},
+"n_ProductSticky": {
+"x": 940,
+"y": 884,
+"w": 390,
+"fill": "teal",
+"text": "02a · Product, scrolled\nWhat: the same page further down.\nKey decisions:\n• Sticky bottom bar “$10 with group · Start a group”: the offer stays one tap away while reading details (Pinduoduo, China’s largest group-buying app, and Temu, its global marketplace, both by PDD Holdings).\n• Header turns white and keeps back, heart, basket with badge and share, so the main tools don’t disappear on scroll; the status bar switches to dark.\nNext: Start a group → 03."
+},
+"n_HowItWorks": {
+"x": 1410,
+"y": 884,
+"w": 390,
+"fill": "teal",
+"text": "02b · How it works\nWhat: a bottom sheet with 3 steps and short FAQs.\nKey decisions:\n• A sheet, not a new page: the user keeps the product context and closes it with one swipe (Nielsen Norman Group, a leading UX research firm, https://www.nngroup.com/articles/bottom-sheet/).\n• FAQs answer the real fears: what if it doesn’t fill, when do I pay, do friends need Tedooo.\n• The same Start a group CTA at the bottom, so learning leads straight to action.\nNext: Start a group → 03 · close → 02."
+},
+"n_Invite": {
+"x": 1880,
+"y": 1080,
+"w": 390,
+"fill": "teal",
+"text": "03 · Invite friends (1 of 4)\nWhat: the group is created on tap; Anna is 1 of 4, 47h left.\nKey decisions:\n• No extra “Start a group” confirmation screen. The user already tapped Start a group on 02; asking twice was a duplicate step, so it was removed.\n• External channels first (WhatsApp, Messenger, Instagram, Copy link, More), Tedooo friends second. The client wants new users from outside, unlike Pinduoduo (China’s largest group-buying app), which groups existing users.\n• Real brand logos in brand colors. Messages was replaced by Messenger: two green icons side by side were confusing; SMS is still in “More”.\n• Editable message and link preview: people see exactly what their friend will get.\n• The message says “we all pay $10”: the friend benefits too, so sharing feels like a favour, not self-interest (prosocial referrals: Gershon, Cryder & John 2020, Journal of Marketing Research, https://profiles.wustl.edu/en/publications/why-prosocial-referral-incentives-work-the-interplay-of-reputatio/).\n• “Leave group” is a quiet red text link with a caption, replacing the unclear “Invite later” and info icon.\nNext: any channel → 04 (prototype assumes two friends joined) · Leave group → 07."
+},
+"n_Forming": {
+"x": 2350,
+"y": 1104,
+"w": 390,
+"fill": "teal",
+"text": "04 · Group forming (3 of 4)\nWhat: progress, timer and the last invite.\nKey decisions:\n• Headline “Just 1 more to unlock $10” and a progress bar: goal-gradient effect, people speed up as they near a goal (Kivetz, Urminsky & Zheng 2006, Journal of Marketing Research, https://doi.org/10.1509/jmkr.43.1.39); progress that has already started feels closer to done (Nunes & Drèze 2006, endowed progress effect, Journal of Consumer Research, https://doi.org/10.1086/500480).\n• Timer is a small pill, not a big ring: people progress is the main message. Warning color, Danger only in the last 2 hours.\n• Squad Starter badge (brief’s bonus task, my proposal): a medal with a 4-segment ring, 3 filled, so the badge is tied to group progress. Lifts signups / K-factor.\n• “Your invites” lets Anna see whom she invited. Remind only for Tedooo users (we need an account to notify), once per 24h to avoid spam. External links show open counts, not names, for privacy.\n• “Nudge” renamed to “Remind”: clearer, the word used by Venmo (US peer-to-peer payments) and Splitwise (bill-splitting app).\n• ⋯ menu holds rare and destructive actions instead of the main screen.\nNext: Invite one more friend → 05 (prototype assumes the 4th joined) · “1 spot” → 10 · ⋯ → 06."
+},
+"n_Complete": {
+"x": 2820,
+"y": 884,
+"w": 390,
+"fill": "teal",
+"text": "05 · Group complete\nWhat: all 4 members, $10 each, ready for checkout.\nKey decisions:\n• One main action, Continue to checkout. “View group” was removed: the group is already shown here, a second button only distracted.\n• “Price held for 23h 59m”: nobody has to pay this second, but the deal doesn’t vanish (assumption A3).\n• “You save $5” in Success green: the reward is concrete.\n• Badge unlocked with Share: shows the same medal as on 04, ring now full. Label is ink, not purple, because purple on light purple is 3.4:1.\nNext: checkout (out of scope) · close → 01."
+},
+"n_MoreMenu": {
+"x": 1410,
+"y": 3184,
+"w": 390,
+"fill": "teal",
+"text": "06 · Group options (⋯ on 04)\nWhat: How it works, Share group link, Notifications, Leave group.\nKey decisions:\n• Rare and destructive actions live on a second level so they don’t compete with “Invite one more friend” (Apple Human Interface Guidelines, https://developer.apple.com/design/human-interface-guidelines/menus ; Google Material Design menus, https://m3.material.io/components/menus/overview).\n• Each item has a one-line caption, so users know what happens before tapping.\n• Leave group is red and names who is affected (“Cancels the group for Mia and Kate”).\nNext: How it works → 02b · Leave group → 07 · Cancel → 04."
+},
+"n_LeaveGroup": {
+"x": 1880,
+"y": 3184,
+"w": 390,
+"fill": "teal",
+"text": "07 · Leave group: confirm\nWhat: a confirmation sheet.\nKey decisions:\n• Confirmation only for this action, because it cancels the deal for several people (Apple Human Interface Guidelines on alerts and destructive actions, https://developer.apple.com/design/human-interface-guidelines/alerts).\n• The text says exactly what happens: group closes, link stops working, friends are notified, nobody is charged.\n• The safe option, Stay in group, is the filled button; Leave is red text. Reduces accidental taps.\nNext: Stay → 04 · Leave → 08. The same sheet opens from 03."
+},
+"n_LeftGroup": {
+"x": 2350,
+"y": 3184,
+"w": 390,
+"fill": "teal",
+"text": "08 · After leaving\nWhat: back on the product page with a snackbar.\nKey decisions:\n• No separate “You left” screen: the user lands where they can act next (buy alone or start again).\n• Snackbar with Undo (Google Material Design snackbar, https://m3.material.io/components/snackbar/overview). Friends are notified only after it closes, so an accidental leave stays invisible (Gmail “Undo send” pattern, https://support.google.com/mail/answer/2819488).\n• Visible 5-second countdown next to Undo: the action is serious and the window is short; time limits must be visible (WCAG 2.2.1 Timing Adjustable, https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html).\nNext: Undo → 04."
+},
+"n_Expired": {
+"x": 2820,
+"y": 3184,
+"w": 390,
+"fill": "teal",
+"text": "09 · Time ran out\nWhat: 48 hours passed at 3 of 4.\nKey decisions:\n• Honest outcome first, “No one was charged”, in bold.\n• Red only on the clock icon (continues the red last-hours timer); text stays neutral, because red text reads as an error and pushes people to close the screen.\n• Two ways forward: Restart with Mia & Kate (new 48h) or Buy alone $15. Keeps the sale and the people who already said yes.\nNext: Restart → 03 · Buy alone → 02."
+},
+"n_InviteeLanding": {
+"x": 1410,
+"y": 4984,
+"w": 390,
+"fill": "teal",
+"text": "10 · New friend: web landing\nWhat: the page behind the WhatsApp link, works without the app.\nKey decisions:\n• Web, not “install the app first”: app-store detours lose most new users.\n• Who invited you comes first: trust comes from a friend, not the brand (referred customers are more loyal and valuable: Schmitt, Skiera & Van den Bulte 2011, Journal of Marketing, study of 10K bank customers, https://doi.org/10.1509/jm.75.1.46).\n• Zero risk stated clearly: free to join, pay $10 only when the group is full.\nNext: Join Anna’s group → 11."
+},
+"n_SignUp": {
+"x": 1880,
+"y": 4984,
+"w": 390,
+"fill": "teal",
+"text": "11 · Sign up\nWhat: a sheet over the landing: Apple, Google or email.\nKey decisions:\n• Sign-up as a sheet keeps the group visible behind it, so the user remembers why they are signing up.\n• One-tap options first, email last; every extra field loses new users.\n• “You’ll join Anna’s group right after”: the reward is right after the effort.\nNext: any option → 12."
+},
+"n_YoureIn": {
+"x": 2350,
+"y": 4984,
+"w": 390,
+"fill": "teal",
+"text": "12 · You’re in\nWhat: confirmation for any invited friend.\nKey decisions:\n• Status 3 of 4 with the same progress card as Anna’s, so everyone sees the same truth.\n• Soft ask to invite someone for the last spot: a new user can bring the next one (viral loop), without pressure.\n• “Keep shopping” brings new users into Tedooo, which supports the brief’s signup goal.\nNext: Invite a friend · Keep shopping → 01. Mia (lane 4) sees the same screen."
+},
+"n_GroupFull": {
+"x": 2820,
+"y": 4984,
+"w": 390,
+"fill": "teal",
+"text": "13 · Group is full\nWhat: what a late friend sees when all spots are taken.\nKey decisions:\n• First 3 friends get in; no overfilling, so the price promise stays simple.\n• The late friend is not rejected: “Start my own group · $10” turns them into a new initiator (growth loop); “Buy alone · $15” is the fallback.\nNext: both → 11 (sign up first)."
+},
+"n_Push": {
+"x": 1410,
+"y": 6784,
+"w": 390,
+"fill": "teal",
+"text": "14 · Push to an existing user\nWhat: a lock-screen notification.\nKey decisions:\n• The friend’s name comes first (“Anna invited you…”): personal notifications get opened more than promos.\n• Item, $10 vs $15, spots and time in one line: enough to decide whether to open.\nNext: tap → 15."
+},
+"n_InAppInvite": {
+"x": 1880,
+"y": 6784,
+"w": 390,
+"fill": "teal",
+"text": "15 · Invite in the app\nWhat: the in-app invitation for an existing user.\nKey decisions:\n• Shows who invited (you follow each other, mutual friends): social proof and trust.\n• Join group · $10 or Not now. A decline is silent, Anna is not told, so saying no is not awkward and the friendship is not put under pressure.\nNext: Join → 12 · Not now → 01."
+}
+},
+"order": [
+"Main.dc.html",
+"Product.dc.html",
+"ProductSticky.dc.html",
+"HowItWorks.dc.html",
+"Invite.dc.html",
+"Forming.dc.html",
+"Complete.dc.html",
+"MoreMenu.dc.html",
+"LeaveGroup.dc.html",
+"LeftGroup.dc.html",
+"Expired.dc.html",
+"InviteeLanding.dc.html",
+"SignUp.dc.html",
+"YoureIn.dc.html",
+"GroupFull.dc.html",
+"Push.dc.html",
+"InAppInvite.dc.html"
+],
+"pages": [],
+"title": "Tedooo · Group purchase screens v2"
+}
